@@ -1,6 +1,6 @@
 cask "authd" do
-  version "26.11.1"
-  sha256 "4dbe74db05ae775cc9e1bd6086f3dfd089265301a3c5040c20eb69510df0032e"
+  version "26.12.0"
+  sha256 "909671aabfd42b74f704eecf7d4f927ecbd808902525e88fb2e5e5da765c6c7f"
 
   url "https://releases.circles.ac/authd/#{version}/authd-#{version}.dmg"
   name "authd"
