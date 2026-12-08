@@ -1,0 +1,11 @@
+Package: sandbox
+Version: 26.12.1
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/sandbox
+Description: E2B-compatible sandbox control plane
+Filename: ../../../../sandbox/releases/download/v26.12.1/sandbox_26.12.1_amd64.deb
+Size: 41338596
+SHA256: d552d36768d18ebf00539da3f1f7bd3b482f99da63a124e1afa8211a68e2b72f
