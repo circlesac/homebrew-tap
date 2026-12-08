@@ -1,0 +1,11 @@
+Package: gh2
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/gh2-cli
+Description: GitHub App lifecycle and Support operations
+Filename: ../../../../gh2-cli/releases/download/v26.12.0/gh2_26.12.0_amd64.deb
+Size: 40956242
+SHA256: 1958cc67eb4c5588fa2ca16f366fde7bc8a42dcd27baa2c36d5da5380ab885a1
