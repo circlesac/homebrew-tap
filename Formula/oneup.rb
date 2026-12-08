@@ -1,28 +1,28 @@
 class Oneup < Formula
   desc "CalVer-based version management for npm packages"
   homepage "https://github.com/circlesac/oneup"
-  version "26.10.0"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/oneup/releases/download/v#{version}/oneup-aarch64-apple-darwin.tar.gz"
-      sha256 "80fdf58b77e9f0ed4e6ee6046426fc68bd2c2d17625a1b00ccd624f73a507a16"
+      sha256 "9425a62e3a4156ca5e7ef4cdc97ebdf5e73df9c13646805f40df6d28ebc93633"
     end
     on_intel do
       url "https://github.com/circlesac/oneup/releases/download/v#{version}/oneup-x86_64-apple-darwin.tar.gz"
-      sha256 "494772b8ce739a342ced041d55963b8643fdf11a6577b680b7d6b1f00a5cc7c5"
+      sha256 "3b41de3609470e4a87a6974149c1e0c49f6c9cbf505004ded56c9eb4a305b928"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/oneup/releases/download/v#{version}/oneup-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0e707ca00a804e09bbfc083e21887c5c5a5b9e908f3ad7630b5a7263a9faac62"
+      sha256 "aab3685576c97c24f79ee04c04448793ad7c1bb83bf3d6564199c515a4836fad"
     end
     on_intel do
       url "https://github.com/circlesac/oneup/releases/download/v#{version}/oneup-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a273beb6314db1b85e91def55a957e97aa6e44621ea7e7bca009a393f03538c1"
+      sha256 "8e59a5c009c164246c970b96d47cbc93a804d616498310798a4d3c7201a9aad1"
     end
   end
 

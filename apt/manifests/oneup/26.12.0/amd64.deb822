@@ -1,0 +1,11 @@
+Package: oneup
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/oneup
+Description: CalVer-based version management
+Filename: ../../../../oneup/releases/download/v26.12.0/oneup_26.12.0_amd64.deb
+Size: 2411256
+SHA256: 5b07539ec5a8acf7ea35e079a63a3ef2c59bf3b66283c53660d0c4c531d6fbe7
