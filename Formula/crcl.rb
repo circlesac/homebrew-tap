@@ -1,28 +1,28 @@
 class Crcl < Formula
   desc "Circles CLI — manage orgs, API keys, and authenticate with circles.ac"
   homepage "https://github.com/circlesac/crcl-cli"
-  version "26.8.1"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/crcl/releases/download/v#{version}/crcl-darwin-arm64.tar.gz"
-      sha256 "326425c32f9c48867a0b5e30cc22831010c0faecf9657227353ed6596451141a"
+      sha256 "383447d067ece979d013a58cd64c8dde24d0152985661abba261082da71d7755"
     end
     on_intel do
       url "https://github.com/circlesac/crcl/releases/download/v#{version}/crcl-darwin-amd64.tar.gz"
-      sha256 "05c6b023295d2c783ff90f66591eb5c55ae844013bc7849b71b033d21fec58b0"
+      sha256 "d96782fbe6b7078917efd4ce41f1c2c4ffc578b55fe82f1efecb18a41d61663d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/crcl/releases/download/v#{version}/crcl-linux-arm64.tar.gz"
-      sha256 "0f8a178cdaea9d60248300289c3bc552c6456c94fd445e9b774e95ea7a284de3"
+      sha256 "c1d966017803a87df12984b543414a4197f6caacf8399ddf12e642b902d3c802"
     end
     on_intel do
       url "https://github.com/circlesac/crcl/releases/download/v#{version}/crcl-linux-amd64.tar.gz"
-      sha256 "208570899336d7c039e4964a482d9374a6a1b79288500d83fb76d52f61ea22ab"
+      sha256 "53b3a71b7d6b9675bfd3a5372ec03a23f5eb4dc676782fe5aeeb450c6b19f892"
     end
   end
 

@@ -1,0 +1,11 @@
+Package: crcl
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/crcl-cli
+Description: Manage Circles organizations, API keys, and authentication
+Filename: ../../../../crcl-cli/releases/download/v26.12.0/crcl_26.12.0_arm64.deb
+Size: 40048936
+SHA256: 32da22f7c27fdbc5a717f075a804622227772f5fc4446fe5d78bca5ebe0e64c0
