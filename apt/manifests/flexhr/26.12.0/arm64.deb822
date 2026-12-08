@@ -1,0 +1,11 @@
+Package: flexhr
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/flex-cli
+Description: Flex HR command-line client
+Filename: ../../../../flex-cli/releases/download/v26.12.0/flexhr_26.12.0_arm64.deb
+Size: 40055720
+SHA256: f85a9345d9be0d97a6174faec51f4eb0a45e6cb01336bc29279368cee0ab6582
