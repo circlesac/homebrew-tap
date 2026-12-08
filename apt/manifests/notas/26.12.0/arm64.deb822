@@ -1,0 +1,11 @@
+Package: notas
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/notas-cli
+Description: Multi-provider notes and documents command-line client
+Filename: ../../../../notas-cli/releases/download/v26.12.0/notas_26.12.0_arm64.deb
+Size: 40057130
+SHA256: b6aa74352e0e54e626057a97c56f94ed80256d6c99fa56dba91f1e20e670354d

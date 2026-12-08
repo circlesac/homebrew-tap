@@ -1,28 +1,28 @@
 class Notas < Formula
   desc "Multi-provider notes & docs CLI"
   homepage "https://github.com/circlesac/notas-cli"
-  version "26.6.0"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/notas-cli/releases/download/v#{version}/notas-darwin-arm64.tar.gz"
-      sha256 "ea82e71e0cb0278814ef0ac5d9fc7e4fcf04816a5eb33140141a3888c1752e7a"
+      sha256 "356760f6499d9b911a773dd029a282254f5832a3a519b8d067dbac712edb18bc"
     end
     on_intel do
       url "https://github.com/circlesac/notas-cli/releases/download/v#{version}/notas-darwin-x64.tar.gz"
-      sha256 "a43979c27e38b43f66614e938b7249b8bb5c66dcdb0323319c0ab0a007ee394e"
+      sha256 "204916a0c6041f46e4d383078a149f13b829b404c514b886a619ebb36bbfe67e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/notas-cli/releases/download/v#{version}/notas-linux-arm64.tar.gz"
-      sha256 "cb23c715716657466f0ad163357b5316538f17d303b0a86572f3dd2286fb57d6"
+      sha256 "82f8cc945797bca3b1bfefdf9b531952cfcb087cc60561bfdf352890f0c35ec8"
     end
     on_intel do
       url "https://github.com/circlesac/notas-cli/releases/download/v#{version}/notas-linux-x64.tar.gz"
-      sha256 "98343fcf3ec2d50440b6d716dd06fee168b96fbb393f2778ca5c85a4c5d79bd1"
+      sha256 "add42debd276e98b3c572ed523f344f1f11d725588b20921ecbaa544eec56c0b"
     end
   end
 
