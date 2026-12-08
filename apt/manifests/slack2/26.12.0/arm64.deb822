@@ -1,0 +1,11 @@
+Package: slack2
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/slack2-cli
+Description: Slack app lifecycle and workspace administration
+Filename: ../../../../slack2-cli/releases/download/v26.12.0/slack2_26.12.0_arm64.deb
+Size: 40061496
+SHA256: aab3ce04a0b59e23ac340f4c29bb5fdfa95c192e949695179dc8e134504780fc

@@ -1,28 +1,28 @@
 class Slack2 < Formula
   desc "Slack app lifecycle CLI — create, install, and manage Slack apps from the terminal"
   homepage "https://github.com/circlesac/slack2-cli"
-  version "26.9.0"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/slack2-cli/releases/download/v#{version}/slack2-darwin-arm64.tar.gz"
-      sha256 "c5c2fd72bc60f4ae82ffa77177b8c10177de56f358777c77f3ef646d470b4569"
+      sha256 "d462c56149ad501518052fa7fab804a32b68e697a3ff3b813e5878258a95b6cb"
     end
     on_intel do
       url "https://github.com/circlesac/slack2-cli/releases/download/v#{version}/slack2-darwin-x64.tar.gz"
-      sha256 "735d1e34817aa1fd6db8554ca8a2a25f6c3274de08646d1d2360d42475365ff7"
+      sha256 "d1211c60d53b2c3b800b8c1e9fa6f4664247cad75b2170eae8f0d2df41eef122"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/slack2-cli/releases/download/v#{version}/slack2-linux-arm64.tar.gz"
-      sha256 "7d26a3ea6b1b4150c31f8f99856c130d534ef62b7d35c05bc35c2f0866ac9107"
+      sha256 "dbea29c81564b21453a6c00c9bd43c686816916940b382234eaa6920281063e6"
     end
     on_intel do
       url "https://github.com/circlesac/slack2-cli/releases/download/v#{version}/slack2-linux-x64.tar.gz"
-      sha256 "1bf743622d40680944bbdec8a6497a07b5a2eae22a7ed7bc812fee7cdc1b73c5"
+      sha256 "185401017d4bc22cef35d9fe64e39bd62f16b8996692273a9c087a8db3248eaf"
     end
   end
 
