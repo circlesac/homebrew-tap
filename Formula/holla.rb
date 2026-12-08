@@ -1,28 +1,28 @@
 class Holla < Formula
   desc "CLI tool that acts as you on messaging platforms"
   homepage "https://github.com/circlesac/holla-cli"
-  version "26.10.1"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/holla-cli/releases/download/v#{version}/holla-darwin-arm64.tar.gz"
-      sha256 "eaad48f98ea4b394601feca2ecaa2028dc9d28721d86755b519c034eda67f60f"
+      sha256 "f938214d58ae9eb5a057611434333c56e3d701ad17d19a251632a34608f6ca76"
     end
     on_intel do
       url "https://github.com/circlesac/holla-cli/releases/download/v#{version}/holla-darwin-x64.tar.gz"
-      sha256 "35342e933713ea22bba5bb51b4d27831e8f884d7ccf9cecd98a3c424a4fe4cd7"
+      sha256 "0433e347f6219a809a8287679b02a3322689a82bded62203b735525fc897a2cf"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/holla-cli/releases/download/v#{version}/holla-linux-arm64.tar.gz"
-      sha256 "52ed9c9c3517b74a32022ca24679bc64dadc876c77c25256b6619831ee981d80"
+      sha256 "4f71562d107f87e28d7f6281bcc5a745cf97d81fc6307bfd62d1c6162b6ed4bd"
     end
     on_intel do
       url "https://github.com/circlesac/holla-cli/releases/download/v#{version}/holla-linux-x64.tar.gz"
-      sha256 "34594a237fbc66e25950dd14ef173ba9a1c2368e14219892ec3f6e8380a753e5"
+      sha256 "3cb620ac7d713d35af800f30109bf59012317b25cbf0388ad8df05a99d9b8572"
     end
   end
 
