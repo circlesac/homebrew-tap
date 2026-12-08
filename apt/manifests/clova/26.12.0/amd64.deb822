@@ -1,0 +1,11 @@
+Package: clova
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/clova-cli
+Description: CLOVA Note transcripts and summaries from the terminal
+Filename: ../../../../clova-cli/releases/download/v26.12.0/clova_26.12.0_amd64.deb
+Size: 40937902
+SHA256: dcd6a1111d015f4a0f40e6fdd08b6a833db3bd90e19d83efeb0ba0deb6de29b9

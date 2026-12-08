@@ -1,28 +1,28 @@
 class Clova < Formula
   desc "CLOVA Note CLI — transcripts, summaries, speakers, and audio from the terminal"
   homepage "https://github.com/circlesac/clova-cli"
-  version "26.11.0"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/clova-cli/releases/download/v#{version}/clova-darwin-arm64.tar.gz"
-      sha256 "c5ca71627e19740459e4c0a53965bfc49468406df4cc873544aee4245fc2afee"
+      sha256 "38d51c0d8e2f08aec86aa5c9e3fdd89aa16855ee83678dd2a884e4868df90593"
     end
     on_intel do
       url "https://github.com/circlesac/clova-cli/releases/download/v#{version}/clova-darwin-x64.tar.gz"
-      sha256 "f5d709185c29ef292e147df87f948a0fb0cd7c02c2d7e96ae940a5fa7ec8bdc0"
+      sha256 "23d1cb97d09088d5e9467aa3096072fb1d5d69f670b26180cb8ef8aed50397e6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/circlesac/clova-cli/releases/download/v#{version}/clova-linux-arm64.tar.gz"
-      sha256 "986cfd6cbbea3d31376368bde7ba284fd40803e32d792bc05b9676c6de775a67"
+      sha256 "9bfc396849c57530a142e185e3c5a952691a696595a7dec66557e75248dd8130"
     end
     on_intel do
       url "https://github.com/circlesac/clova-cli/releases/download/v#{version}/clova-linux-x64.tar.gz"
-      sha256 "27e901dcb68f02d20ea093c698e3aa8522ef6d18b0dc7bca775a83a4d6caa174"
+      sha256 "feefa6a80c5887bc0d8028fb362ec2e2b15fd9a9c220416114488c7ac0942d99"
     end
   end
 
