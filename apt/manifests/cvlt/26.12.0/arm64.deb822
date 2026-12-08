@@ -1,0 +1,11 @@
+Package: cvlt
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/vault
+Description: 1Password-compatible secrets CLI for Circles Vault
+Filename: ../../../../vault/releases/download/v26.12.0/cvlt_26.12.0_arm64.deb
+Size: 40067408
+SHA256: f7f72716bcb32935f4ec1b0b7be0cf77ed2dae80f6780cf11812f63e34530cf6
