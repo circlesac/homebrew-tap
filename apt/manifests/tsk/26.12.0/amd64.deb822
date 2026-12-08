@@ -1,0 +1,11 @@
+Package: tsk
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/tsk-cli
+Description: Unified task management command-line client
+Filename: ../../../../tsk-cli/releases/download/v26.12.0/tsk_26.12.0_amd64.deb
+Size: 41019508
+SHA256: 652595fc04c2f1e06af4c711e1241335a00791cee74c87fc1df210b158f3a8f4
