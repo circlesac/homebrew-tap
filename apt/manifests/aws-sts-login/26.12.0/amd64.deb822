@@ -1,0 +1,11 @@
+Package: aws-sts-login
+Version: 26.12.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/aws-sts-login
+Description: AWS Console auto-login CLI
+Filename: ../../../../aws-sts-login/releases/download/v26.12.0/aws-sts-login_26.12.0_amd64.deb
+Size: 40941576
+SHA256: 63cc20e27cedb33398660e6277b8a4e654d4208eb0a1cc70c5ace79b31d036ac
