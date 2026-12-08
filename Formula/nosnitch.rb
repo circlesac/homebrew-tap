@@ -1,17 +1,17 @@
 class Nosnitch < Formula
   desc "Stop your coding agent from snitching your code to model training"
   homepage "https://github.com/circlesac/nosnitch-cli"
-  version "26.9.0"
+  version "26.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/circlesac/nosnitch-cli/releases/download/v#{version}/nosnitch-darwin-arm64.tar.gz"
-      sha256 "f4b67007705c0111dccc4d80a09859a79994457ea9b3c360dd0d1e48a3494ebd"
+      sha256 "98f995c39ede883314ed849abb6adf2220b8fc778d411997902c217bb090fe43"
     end
     on_intel do
       url "https://github.com/circlesac/nosnitch-cli/releases/download/v#{version}/nosnitch-darwin-amd64.tar.gz"
-      sha256 "311f9393a2c5f87511a6afcef9ca2c1154b7e40e49a475c021fd9997b3690626"
+      sha256 "5db54e2bf19be29536e2464dc397f470f4f68d7be7353347b4cd4503445e476f"
     end
   end
 
@@ -19,11 +19,11 @@ class Nosnitch < Formula
     depends_on "libsecret"
     on_arm do
       url "https://github.com/circlesac/nosnitch-cli/releases/download/v#{version}/nosnitch-linux-arm64.tar.gz"
-      sha256 "1f15f766c50039c24e7d3ef2c88737c1187610941561d475dacee36f3ef8f1bf"
+      sha256 "320d2831bfaf10df6f7fda738ec5cc1d5a1b2a8fc942a831b7281a7b26f443ff"
     end
     on_intel do
       url "https://github.com/circlesac/nosnitch-cli/releases/download/v#{version}/nosnitch-linux-amd64.tar.gz"
-      sha256 "6ffcc576783d8a2a0ee62e87113b2e37bfa3bf7d7d242d21ee4791f0cbed5581"
+      sha256 "c09fd9f9b63610cfe65ef59c0b565ede25ffdecf879f6596ec7c28f43959e6e5"
     end
   end
 
