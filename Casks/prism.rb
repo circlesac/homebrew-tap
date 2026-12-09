@@ -1,6 +1,6 @@
 cask "prism" do
-  version "26.11.7"
-  sha256 "b5e686975b4b68c26e029db14c7429767694a2530541a925b93fb736be6a258f"
+  version "26.12.0"
+  sha256 "f78a7baddfb64b43a20d4e636e16adc10a7258c0230b447f78b2be87d4aa3099"
 
   url "https://releases.circles.ac/prism/#{version}/Prism-#{version}.dmg"
   name "Prism"
