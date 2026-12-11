@@ -1,6 +1,6 @@
 cask "temple" do
-  version "26.12.4"
-  sha256 "e4fb291bb43c1f583ca8e465f7eb9b35f6b92a2f3c7ffa1d6fae8b590eaeaacb"
+  version "26.12.5"
+  sha256 "1c62ae3e52838cdcf2f14b7de0147fc817dd2b25fa18eff065ff55ff3d78b790"
 
   url "https://releases.circles.ac/temple/#{version}/temple-server-#{version}.dmg"
   name "Temple Server"
