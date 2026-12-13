@@ -1,0 +1,11 @@
+Package: holla
+Version: 26.12.1
+Section: utils
+Priority: optional
+Architecture: arm64
+Maintainer: Circles <packages@circles.ac>
+Homepage: https://github.com/circlesac/holla-cli
+Description: Multi-provider messaging command-line client
+Filename: ../../../../holla-cli/releases/download/v26.12.1/holla_26.12.1_arm64.deb
+Size: 40271110
+SHA256: 15182af7a79b7eb3210bf00d99a12e40c60c510231606fffacef72c5a750c351
